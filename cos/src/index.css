@@ -1,0 +1,132 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/geist";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --text: #ffffff;
+  --text-h: #ffffff;
+  --bg: #000000;
+  --border: oklch(0.25 0 0);
+  --code-bg: #111111;
+  --accent: #90c53f;
+  --accent-bg: rgba(144, 197, 63, 0.1);
+  --accent-border: rgba(144, 197, 63, 0.5);
+  --social-bg: rgba(20, 20, 20, 0.5);
+  --shadow:
+    rgba(144, 197, 63, 0.2) 0 10px 20px -3px, rgba(144, 197, 63, 0.1) 0 4px 6px -2px;
+
+  --sans: 'Impact', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: 'Impact', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.5px;
+  color-scheme: dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+
+  --background: #000000; /* Pure Black */
+  --foreground: oklch(0.98 0 0); /* White */
+
+  --card: #0a0a0a;
+  --card-foreground: oklch(0.98 0 0);
+
+  --popover: #0a0a0a;
+  --popover-foreground: oklch(0.98 0 0);
+
+  --primary: #90c53f; /* Monster Neon Green */
+  --primary-foreground: #000000; /* Black for contrast */
+
+  --secondary: oklch(0.2 0 0); /* Dark gray */
+  --secondary-foreground: oklch(0.98 0 0);
+
+  --muted: oklch(0.2 0 0);
+  --muted-foreground: oklch(0.7 0 0);
+
+  --accent: #90c53f;
+  --accent-foreground: #000000;
+
+  --destructive: oklch(0.6 0.2 25); /* Red */
+  --destructive-foreground: oklch(0.98 0 0);
+
+  --border: oklch(0.25 0 0);
+  --input: oklch(0.25 0 0);
+  --ring: #90c53f;
+
+  --radius: 0; /* Blocky edges for Monster style */
+}
+
+.dark {
+  --background: #000000;
+  --foreground: oklch(0.98 0 0);
+  --card: #0a0a0a;
+  --card-foreground: oklch(0.98 0 0);
+  --popover: #0a0a0a;
+  --popover-foreground: oklch(0.98 0 0);
+  --primary: #90c53f;
+  --primary-foreground: #000000;
+  --secondary: oklch(0.2 0 0);
+  --secondary-foreground: oklch(0.98 0 0);
+  --muted: oklch(0.2 0 0);
+  --muted-foreground: oklch(0.7 0 0);
+  --accent: #90c53f;
+  --accent-foreground: #000000;
+  --destructive: oklch(0.6 0.2 25);
+  --destructive-foreground: oklch(0.98 0 0);
+  --border: oklch(0.25 0 0);
+  --input: oklch(0.25 0 0);
+  --ring: #90c53f;
+}
+
+@theme inline {
+  --font-heading: var(--font-sans);
+  --font-sans: 'Impact', 'Geist Variable', sans-serif;
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: var(--radius);
+  --radius-md: var(--radius);
+  --radius-lg: var(--radius);
+  --radius-xl: var(--radius);
+  --radius-2xl: var(--radius);
+  --radius-3xl: var(--radius);
+  --radius-4xl: var(--radius);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+}

@@ -1,5 +1,4 @@
 import { AuthForms } from '../components/AuthForms'
-import { Zap } from 'lucide-react'
 import { useAuthStore } from '../lib/store/useAuthStore'
 import { Navigate } from 'react-router-dom'
 

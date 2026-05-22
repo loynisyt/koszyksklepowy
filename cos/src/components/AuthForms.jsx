@@ -48,7 +48,7 @@ export function AuthForms() {
   return (
     <div className="w-full max-w-md mx-auto p-8 rounded-2xl bg-[#0a0a0a] border border-border/50 shadow-[0_0_30px_rgba(144,197,63,0.1)]">
       <div className="flex justify-center mb-8">
-        <Zap className="h-12 w-12 text-primary drop-shadow-[0_0_15px_rgba(144,197,63,0.6)]" />
+        <img src="favicon.png" alt="Monster Logo" className="h-32 w-32 object-contain group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_15px_rgba(144,197,63,0.6)]" />
       </div>
       
       <div className="flex gap-4 mb-8">
